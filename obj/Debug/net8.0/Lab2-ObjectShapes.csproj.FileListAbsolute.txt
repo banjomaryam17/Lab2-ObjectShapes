@@ -1,0 +1,14 @@
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/bin/Debug/net8.0/Lab2-ObjectShapes
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/bin/Debug/net8.0/Lab2-ObjectShapes.deps.json
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/bin/Debug/net8.0/Lab2-ObjectShapes.runtimeconfig.json
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/bin/Debug/net8.0/Lab2-ObjectShapes.dll
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/bin/Debug/net8.0/Lab2-ObjectShapes.pdb
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/Lab2-ObjectShapes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/Lab2-ObjectShapes.AssemblyInfoInputs.cache
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/Lab2-ObjectShapes.AssemblyInfo.cs
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/Lab2-ObjectShapes.csproj.CoreCompileInputs.cache
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/Lab2-ObjectShapes.dll
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/refint/Lab2-ObjectShapes.dll
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/Lab2-ObjectShapes.pdb
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/Lab2-ObjectShapes.genruntimeconfig.cache
+/Users/maryam/RiderProjects/Lab2-ObjectShapes/obj/Debug/net8.0/ref/Lab2-ObjectShapes.dll
